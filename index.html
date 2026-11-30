@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3a0812">
+<title>Ankita Weds Gurpreet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg"></div>
+<button id="sound" class="sound" aria-label="Toggle music">🔇</button>
+
+<!-- LOADING -->
+<section id="ld" class="screen active">
+  <div class="frame">
+    <p class="small">ੴ ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ</p>
+    <h2>ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ</h2>
+    <div class="orn">❖ ❖ ❖</div>
+    <div class="bar"><i id="barFill"></i></div>
+    <p class="small">Loading <span id="pct">0</span>%</p>
+  </div>
+</section>
+
+<!-- SCREEN 1 -->
+<section id="s1" class="screen">
+  <div class="frame">
+    <p class="small">✦ ੴ ✦</p>
+    <h1>Ankita <span>Weds</span> Gurpreet</h1>
+    <div class="orn">❖ ❖ ❖</div>
+    <p class="small">Wedding Celebrations</p>
+    <p class="small">Especially Invited</p>
+    <div id="guestName" class="guest">GUEST NAME</div>
+    <button id="openBtn" class="gold-btn">TAP TO OPEN</button>
+  </div>
+</section>
+
+<!-- ENVELOPE -->
+<div id="env" class="env-wrap">
+  <div class="envelope">
+    <div class="letter"></div><div class="pocket"></div><div class="flap"></div><div class="seal">ੴ</div>
+  </div>
+</div>
+
+<!-- SCREEN 2 -->
+<section id="s2" class="screen">
+  <div class="card">
+    <div class="art" id="art"></div>
+    <h1 class="sm">Ankita <span>Weds</span> Gurpreet</h1>
+    <p class="dear">Dear <b id="guestName2"></b>, we joyfully invite you to celebrate with us.</p>
+    <div class="slides" id="slides"></div>
+    <div class="dots" id="dots"></div>
+    <div class="row">
+      <button id="yesBtn" class="gold-btn mini">YES, I'LL BE THERE</button>
+      <button id="noBtn" class="out-btn">SORRY, CAN'T MAKE IT</button>
+    </div>
+    <p id="rsvpMsg" class="rsvp-msg"></p>
+  </div>
+</section>
+
+<!-- ADMIN (open index.html?admin) -->
+<section id="admin" class="screen admin">
+  <div class="panel">
+    <h1 class="sm">Admin Demo</h1>
+    <p class="note">⚠️ Demo only: guest data is saved in <b>this browser's localStorage</b>. It is <b>not</b> a shared backend, so opens &amp; RSVPs from guests' phones will <b>not</b> appear here. Links themselves work for everyone.</p>
+    <input id="nameIn" type="text" placeholder="Enter guest name (e.g. Rohit Pathak)" autocomplete="off">
+    <button id="genBtn" class="gold-btn mini">GENERATE INVITATION</button>
+    <div id="result" class="result"></div>
+    <h2 class="sm">Guest List</h2>
+    <div id="list"></div>
+  </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
