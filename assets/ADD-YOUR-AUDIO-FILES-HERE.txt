@@ -1,0 +1,7 @@
+Add your two audio files to this folder:
+
+1) opening.mp3  - plays on the first/landing page when the visitor taps Sound.
+2) music.mp3    - starts when the visitor taps Open Invitation and continues through the invitation.
+
+Use MP3 files, preferably compressed to 128-192 kbps. Keep these exact filenames.
+Use audio you own or have permission/licence to use.
